@@ -1,0 +1,41 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAWK'eS O'CLOCK WEBSITE</title>
+    <link rel="stylesheet" href="mycss.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="boxlogo"></div>
+            <div class="menuline">
+                <div class="bar"><a href="overview.html">OVERVIEW</a></div>
+                <div class="bar"><a href="order.html">ORDER LIST</a></div>
+                <div class="bar"><a href="about.html">ABOUT</a></div>
+                <div class="bar"><a href="index.html">HOME</a></div>
+            </div>
+        </div>
+    </div>
+    <div class="section" id="contact">
+        <div class="contact-container">
+            <h10>CHECK OUT</h10>
+            <form class="contact-form" onsubmit="showAlert(event)">
+                <input type="text" placeholder="Name" required></input>
+                <input type="text" placeholder="Address" required></input>
+                <input type="text" placeholder="Order" required></input>
+                <button type="submit">Order Now</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        function showAlert(event) {
+            event.preventDefault();
+            alert("Thank you! Your message has been sent.");
+    }
+    </script>
+    <footer class="footer">
+        &copy; HAWK'ES O'CLOCK HOMEMADE PRODUCTS
+    </footer>
+</body>
+</html>
